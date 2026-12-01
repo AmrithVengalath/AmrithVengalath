@@ -10,7 +10,7 @@
     {
       "npm": "react-native-deeplink-devtools",
       "version": "0.1.1",
-      "downloads": 52,
+      "downloads": 47,
       "stars": 9,
       "forks": 0
     },
@@ -1858,10 +1858,15 @@
         "date": "2026-11-30",
         "level": 0,
         "count": 0
+      },
+      {
+        "date": "2026-12-01",
+        "level": 1,
+        "count": 1
       }
     ],
-    "total": 289,
-    "activeDays": 43,
+    "total": 290,
+    "activeDays": 44,
     "busiest": 47
   },
   "posts": {
