@@ -3,7 +3,7 @@
     {
       "npm": "react-native-doctor-ci",
       "version": "0.2.0",
-      "downloads": 47,
+      "downloads": 44,
       "stars": 9,
       "forks": 0
     },
@@ -1851,6 +1851,11 @@
       },
       {
         "date": "2026-12-06",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-12-07",
         "level": 0,
         "count": 0
       }
