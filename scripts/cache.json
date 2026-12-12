@@ -17,7 +17,7 @@
     {
       "npm": "react-native-release-health",
       "version": "0.1.0",
-      "downloads": 38,
+      "downloads": 37,
       "stars": 9,
       "forks": 0
     }
@@ -1876,6 +1876,11 @@
       },
       {
         "date": "2026-12-11",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-12-12",
         "level": 0,
         "count": 0
       }
