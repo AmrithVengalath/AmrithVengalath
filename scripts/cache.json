@@ -3,21 +3,21 @@
     {
       "npm": "react-native-doctor-ci",
       "version": "0.2.0",
-      "downloads": 106,
+      "downloads": 99,
       "stars": 9,
       "forks": 0
     },
     {
       "npm": "react-native-deeplink-devtools",
       "version": "0.1.1",
-      "downloads": 99,
+      "downloads": 94,
       "stars": 9,
       "forks": 0
     },
     {
       "npm": "react-native-release-health",
       "version": "0.1.0",
-      "downloads": 62,
+      "downloads": 60,
       "stars": 9,
       "forks": 0
     }
@@ -1861,6 +1861,11 @@
       },
       {
         "date": "2026-12-22",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-12-23",
         "level": 0,
         "count": 0
       }
